@@ -1,6 +1,6 @@
 ## Hi there 👋
 ## 我是潘九成，我在北商😭 ##
-[![非個人官網](https://img.shields.io/badge/個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
+[![非個人官網](https://img.shields.io/badge/非個人官網-181717?style=for-the-badge&logo=githubpages&logoColor=white)](https://hyc.eshachem.com)
 <!--
 **11356035-lab/11356035-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
